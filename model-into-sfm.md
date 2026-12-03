@@ -58,3 +58,8 @@ For more information, please refer to:
 <https://developer.valvesoftware.com/wiki/Material>  
 <https://developer.valvesoftware.com/wiki/Creating_a_Material>  
 
+### Further reading
+If something goes wrong after compiling, these step-by-step write-ups cover the most common follow-up problems:  
+Writing and debugging the QC file: <https://asfmcompile.com/qc-file-tutorial/>  
+Purple and black (missing) textures after compiling: <https://asfmcompile.com/sfm-missing-textures-fix/>  
+Red ERROR model when the compiled model will not load: <https://asfmcompile.com/sfm-red-error-model-fix/>  
